@@ -1,6 +1,6 @@
 <div align="center">
 
-# Marcel Baillargeon
+# Marcel Rivera Baillargeon
 
 ### Revenue Operations Leadership | Cross-Functional Execution | Revenue Systems & Transformation
 
