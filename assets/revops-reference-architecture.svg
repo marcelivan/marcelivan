@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 560" width="880" height="560" role="img" aria-labelledby="t d">
+<title id="t">Revenue operations reference architecture</title>
+<desc id="d">Five stacked layers: people and business context; experiences and channels; applications and workflows; integrations, APIs and automation; data, identity and shared definitions. A governance, security and measurement column spans all five layers. Reference design, not a deployed-system diagram.</desc>
+<rect width="880" height="560" fill="#f8faf9"/>
+<text x="32" y="44" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Arial,sans-serif" font-size="24" font-weight="700" fill="#101d2f">Revenue operations reference architecture</text>
+<text x="32" y="70" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Arial,sans-serif" font-size="15" fill="#3d4f62">Reference design · layers and controls, not a deployed-system diagram</text>
+<defs><marker id="a" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0 0L10 5L0 10z" fill="#0a6b74"/></marker></defs>
+<rect x="32" y="92" width="600" height="72" rx="10" fill="#ffffff" stroke="#9fb3bd" stroke-width="1.5"/>
+<rect x="32" y="92" width="8" height="72" rx="3" fill="#0a6b74"/>
+<text x="58" y="122" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Arial,sans-serif" font-size="18" font-weight="650" fill="#101d2f">1. People, roles and business context</text>
+<text x="58" y="146" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Arial,sans-serif" font-size="14.5" fill="#3d4f62">Who decides, who operates, what the business needs</text>
+<path d="M332 164 V175" stroke="#0a6b74" stroke-width="2" marker-end="url(#a)"/>
+<rect x="32" y="176" width="600" height="72" rx="10" fill="#ffffff" stroke="#9fb3bd" stroke-width="1.5"/>
+<rect x="32" y="176" width="8" height="72" rx="3" fill="#0a6b74"/>
+<text x="58" y="206" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Arial,sans-serif" font-size="18" font-weight="650" fill="#101d2f">2. Experiences and channels</text>
+<text x="58" y="230" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Arial,sans-serif" font-size="14.5" fill="#3d4f62">Email, SMS, webinars, events, web and sales touchpoints</text>
+<path d="M332 248 V259" stroke="#0a6b74" stroke-width="2" marker-end="url(#a)"/>
+<rect x="32" y="260" width="600" height="72" rx="10" fill="#ffffff" stroke="#9fb3bd" stroke-width="1.5"/>
+<rect x="32" y="260" width="8" height="72" rx="3" fill="#0a6b74"/>
+<text x="58" y="290" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Arial,sans-serif" font-size="18" font-weight="650" fill="#101d2f">3. Applications and workflows</text>
+<text x="58" y="314" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Arial,sans-serif" font-size="14.5" fill="#3d4f62">CRM, marketing automation, lifecycle and pipeline processes</text>
+<path d="M332 332 V343" stroke="#0a6b74" stroke-width="2" marker-end="url(#a)"/>
+<rect x="32" y="344" width="600" height="72" rx="10" fill="#ffffff" stroke="#9fb3bd" stroke-width="1.5"/>
+<rect x="32" y="344" width="8" height="72" rx="3" fill="#0a6b74"/>
+<text x="58" y="374" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Arial,sans-serif" font-size="18" font-weight="650" fill="#101d2f">4. Integrations, APIs and automation</text>
+<text x="58" y="398" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Arial,sans-serif" font-size="14.5" fill="#3d4f62">Handoffs, sync contracts, exception and recovery paths</text>
+<path d="M332 416 V427" stroke="#0a6b74" stroke-width="2" marker-end="url(#a)"/>
+<rect x="32" y="428" width="600" height="72" rx="10" fill="#ffffff" stroke="#9fb3bd" stroke-width="1.5"/>
+<rect x="32" y="428" width="8" height="72" rx="3" fill="#0a6b74"/>
+<text x="58" y="458" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Arial,sans-serif" font-size="18" font-weight="650" fill="#101d2f">5. Data, identity and shared definitions</text>
+<text x="58" y="482" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Arial,sans-serif" font-size="14.5" fill="#3d4f62">Lifecycle stages, identity rules, reporting definitions</text>
+<rect x="664" y="92" width="184" height="408" rx="12" fill="#101d2f"/>
+<text x="756" y="132" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Arial,sans-serif" font-size="18" font-weight="700" fill="#ffffff">Governance,</text>
+<text x="756" y="156" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Arial,sans-serif" font-size="18" font-weight="700" fill="#ffffff">security and</text>
+<text x="756" y="180" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Arial,sans-serif" font-size="18" font-weight="700" fill="#ffffff">measurement</text>
+<text x="756" y="232" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Arial,sans-serif" font-size="15" fill="#e4eef0">Decision rights</text>
+<text x="756" y="266" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Arial,sans-serif" font-size="15" fill="#e4eef0">Change control</text>
+<text x="756" y="300" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Arial,sans-serif" font-size="15" fill="#e4eef0">Privacy and consent</text>
+<text x="756" y="334" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Arial,sans-serif" font-size="15" fill="#e4eef0">Data quality</text>
+<text x="756" y="368" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Arial,sans-serif" font-size="15" fill="#e4eef0">Observability</text>
+<text x="756" y="402" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Arial,sans-serif" font-size="15" fill="#e4eef0">Recovery</text>
+<path d="M662 128.0 H636" stroke="#5b7480" stroke-width="1.5" stroke-dasharray="5 4"/>
+<path d="M662 212.0 H636" stroke="#5b7480" stroke-width="1.5" stroke-dasharray="5 4"/>
+<path d="M662 296.0 H636" stroke="#5b7480" stroke-width="1.5" stroke-dasharray="5 4"/>
+<path d="M662 380.0 H636" stroke="#5b7480" stroke-width="1.5" stroke-dasharray="5 4"/>
+<path d="M662 464.0 H636" stroke="#5b7480" stroke-width="1.5" stroke-dasharray="5 4"/>
+<text x="32" y="540" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Arial,sans-serif" font-size="14" fill="#3d4f62">Governance applies across every layer. Tools change; the relationships and controls deserve deliberate design.</text>
+</svg>
